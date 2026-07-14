@@ -1,0 +1,12 @@
+{
+    "actorSpecification": 1,
+    "name": "url-to-markdown",
+    "title": "URL to Clean Markdown — for AI Agents",
+    "description": "Convert any web page into clean, LLM-ready Markdown. Charged only on successful conversion. MCP & x402 ready.",
+    "version": "0.1",
+    "input": "./input_schema.json",
+    "storages": { "dataset": "./dataset_schema.json" },
+    "readme": "../README.md",
+    "dockerfile": "../Dockerfile",
+    "categories": ["AI", "DEVELOPER_TOOLS"]
+}

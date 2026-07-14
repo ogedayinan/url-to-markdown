@@ -1,0 +1,19 @@
+{
+    "$schema": "https://apify.com/schemas/v1/dataset.ide.json",
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "transformation": { "fields": ["title", "wordCount", "url"] },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "title": { "label": "Title", "format": "text" },
+                    "wordCount": { "label": "Words", "format": "number" },
+                    "url": { "label": "URL", "format": "link" }
+                }
+            }
+        }
+    }
+}

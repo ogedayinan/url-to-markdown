@@ -1,0 +1,30 @@
+{
+    "$schema": "https://apify.com/schemas/v1/input.ide.json",
+    "title": "URL to Clean Markdown",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "urls": {
+            "title": "URLs",
+            "type": "array",
+            "description": "Web page URLs to convert into clean, LLM-ready Markdown.",
+            "editor": "requestListSources",
+            "prefill": [{ "url": "https://en.wikipedia.org/wiki/Model_Context_Protocol" }]
+        },
+        "maxItems": {
+            "title": "Max pages",
+            "type": "integer",
+            "description": "Maximum number of pages to process this run.",
+            "default": 100,
+            "minimum": 1,
+            "maximum": 10000
+        },
+        "proxy": {
+            "title": "Use Apify proxy",
+            "type": "boolean",
+            "description": "Route requests through Apify Proxy to reduce blocks. Recommended.",
+            "default": true
+        }
+    },
+    "required": ["urls"]
+}
